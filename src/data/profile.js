@@ -45,7 +45,7 @@ export const profile = {
 
 export const contact = {
   email: 'shaksitabk1203@gmail.com',
-  phone: { display: '+91 63743 71042', href: 'tel:+916374371042' },
+  phone: { display: '', href: 'tel:' },
   resume: 'resume.pdf',
   /** Circular profile links in the Contact section, in display order. */
   social: {
